@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lyra-api
+    runtime: python
+    buildCommand: python3 pack.py
+    startCommand: python3 api.py
+    envVars:
+      - key: LYRA_ADMIN_KEY
+        generateValue: false
+        sync: false
+      - key: LYRA_RPM
+        value: "60"
