@@ -94,6 +94,7 @@ if __name__ == "__main__":
   )
   mem = LambdaMem()
   net = LyraNet(d_model=16, ctx_len=16)
-  print(net.train(corpus, epochs=18, max_lr=0.03))
+  print(net.train(corpus, epochs=4, max_lr=0.04))
   path, kb, sha = LyraPack.export(net, mem, out_file)
   print(f"Built {path} ({kb} KB) | SHA-256: {sha}")
+  
